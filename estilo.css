@@ -1,0 +1,55 @@
+/* ==========================================
+Estilos compartidos - Café Aroma Andino
+========================================== */
+
+/* Colores personalizados del tema */
+:root {
+--color-primario: #4a2c2a;
+--color-secundario: #c7a17a;
+--color-fondo-suave: #f8f5f0;
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: var(--color-fondo-suave) !important;
+}
+
+/* Marca / Logo de la barra de navegación */
+.navbar-brand {
+color: var(--color-primario) !important;
+font-size: 1.4rem;
+}
+
+/* Ajuste uniforme para las imágenes del carrusel */
+.carousel-item img {
+height: 420px;
+object-fit: cover;
+}
+
+/* Tarjetas de productos */
+.card {
+transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+border-color: #e0d7cd !important;
+}
+
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+height: 220px;
+object-fit: cover;
+}
+
+/* Imágenes fijas para la sección de equipo */
+.img-equipo {
+width: 140px;
+height: 140px;
+object-fit: cover;
+}
+
+/* Pie de página personalizado */
+footer {
+background-color: var(--color-primario) !important;
+}
